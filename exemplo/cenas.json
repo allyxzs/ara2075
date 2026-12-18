@@ -1,0 +1,101 @@
+{
+ "reference_date": "2026-12-18",
+ "anchors": [
+  {
+   "name": "Bus stop sign",
+   "scenario": "Commute",
+   "layer": "transit",
+   "anchor": "geo",
+   "light": 70,
+   "texture": 60,
+   "occlusion": true,
+   "people": true,
+   "consent": true,
+   "persistent": true
+  },
+  {
+   "name": "Cafe menu board",
+   "scenario": "Commute",
+   "layer": "food",
+   "anchor": "image",
+   "light": 85,
+   "texture": 90,
+   "occlusion": false,
+   "people": false,
+   "consent": true,
+   "persistent": false
+  },
+  {
+   "name": "Crossing warning",
+   "scenario": "Commute",
+   "layer": "safety",
+   "anchor": "plane",
+   "light": 55,
+   "texture": 40,
+   "occlusion": true,
+   "people": true,
+   "consent": false,
+   "persistent": false
+  },
+  {
+   "name": "Museum plaque",
+   "scenario": "Culture",
+   "layer": "history",
+   "anchor": "image",
+   "light": 80,
+   "texture": 95,
+   "occlusion": true,
+   "people": false,
+   "consent": true,
+   "persistent": true
+  },
+  {
+   "name": "Statue overlay",
+   "scenario": "Culture",
+   "layer": "history",
+   "anchor": "object",
+   "light": 65,
+   "texture": 75,
+   "occlusion": true,
+   "people": true,
+   "consent": true,
+   "persistent": true
+  },
+  {
+   "name": "Face filter ad",
+   "scenario": "Shopping",
+   "layer": "ads",
+   "anchor": "face",
+   "light": 90,
+   "texture": 50,
+   "occlusion": false,
+   "people": true,
+   "consent": false,
+   "persistent": true
+  },
+  {
+   "name": "Shop window price",
+   "scenario": "Shopping",
+   "layer": "ads",
+   "anchor": "plane",
+   "light": 75,
+   "texture": 65,
+   "occlusion": false,
+   "people": false,
+   "consent": true,
+   "persistent": false
+  },
+  {
+   "name": "Park tree label",
+   "scenario": "Park",
+   "layer": "nature",
+   "anchor": "geo",
+   "light": 60,
+   "texture": 35,
+   "occlusion": false,
+   "people": false,
+   "consent": true,
+   "persistent": true
+  }
+ ]
+}
