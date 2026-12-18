@@ -1,0 +1,18 @@
+[package]
+name = "ara2075"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2075 Augmented Reality World Builder - local AR layers and anchors, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara2075"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara2075"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
